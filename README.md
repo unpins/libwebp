@@ -77,6 +77,5 @@ The [Releases](https://github.com/unpins/libwebp/releases) page has standalone b
   -tiff` had just written; the build here supplies libtiff's own compression
   libraries so the format works as it does in the distro packages. It is what
   the extra size buys.
-- **Windows** is built with mingw. Image input there goes through the
-  Windows Imaging Component, which already reads TIFF but knows nothing of
+- **Windows:** image input goes through the Windows Imaging Component, which already reads TIFF but knows nothing of
   PNM, which is routed to the reader built in alongside it.
